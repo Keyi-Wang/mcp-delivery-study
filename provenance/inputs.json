@@ -1,0 +1,916 @@
+{
+  "files": [
+    {
+      "path": "sources/agno/after/mcp.py",
+      "sha256": "f7372053ad27773b2220947a71d7f8c75436d40b1273f7f7d4da79b47d066958"
+    },
+    {
+      "path": "sources/agno/before/mcp.py",
+      "sha256": "3069f8c14d6d4a61553a1c7176a46f436b8ab8cf278cea817e410996d9d9fa06"
+    },
+    {
+      "path": "sources/agno/libs/agno/agno/models/base.py",
+      "sha256": "892e7d6e51045364f68069b1773a99876e4c12b0f021dfd848f7e06c027a1f7f"
+    },
+    {
+      "path": "sources/clients/agno-after-tests.py",
+      "sha256": "1bd4d2ace9489cb7c948757bac7d1263aaea7fb78421fd514084893a509917bc"
+    },
+    {
+      "path": "sources/clients/agno-before-tests.py",
+      "sha256": "6f0676280f2bee92d81b525d8b80217dff39e41e6e44105d6147655b0cd97ef7"
+    },
+    {
+      "path": "sources/clients/hermes-combined-tests.py",
+      "sha256": "025eb22359463b077326741a04e693b8aebc84e0d2432980cbea78338ba16e9a"
+    },
+    {
+      "path": "sources/clients/hermes-first-tests.py",
+      "sha256": "38a6cfc6b9b646c5a3c62093b36ca6d754e65e85cc23e47f37d56bd53cc1e5c9"
+    },
+    {
+      "path": "sources/connected/git-package/LICENSE",
+      "sha256": "8cc7c6e33b24ed4ee8fcccc33eccf102549d04fa4cb9737cecc9770dad1080ff"
+    },
+    {
+      "path": "sources/connected/git-package/PACKAGE-METADATA.txt",
+      "sha256": "08c0fe9c5041ef4611cdffdc55c8723217b9ef7a9c7347ff76d562592ed14167"
+    },
+    {
+      "path": "sources/connected/git-package/__init__.py",
+      "sha256": "c818b6a458dd4b8382ee9856d8f2a1923ee2a2fda2fa4084b6ec41b3cc990603"
+    },
+    {
+      "path": "sources/connected/git-package/__main__.py",
+      "sha256": "86c286117b9b580820e25077f04d6d289dd9669f053852bc5b5093d3e8bc491f"
+    },
+    {
+      "path": "sources/connected/git-package/server.py",
+      "sha256": "1756064c0bd498f0fa5065891b16f4203a54b210eec813f5d1948ac78780316a"
+    },
+    {
+      "path": "sources/connected/hermes/LICENSE",
+      "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6"
+    },
+    {
+      "path": "sources/connected/hermes/agent/__init__.py",
+      "sha256": "4b8495cff6ef2502e6cf2f42e384670d5da7a9cfe7d155e4b52fe971afc4c362"
+    },
+    {
+      "path": "sources/connected/hermes/agent/async_utils.py",
+      "sha256": "9e2dc6964bd826c1cd0a5b756e2031761933d96da76fc4804064121925f04ee7"
+    },
+    {
+      "path": "sources/connected/hermes/agent/conversation_compression.py",
+      "sha256": "dc5522b1f9582111cc139176e1a4ce0b3c1cebe2c72140f280aa0d5f033fdad8"
+    },
+    {
+      "path": "sources/connected/hermes/agent/delegation_context.py",
+      "sha256": "5644ad3f644ac33a7febf47d0b949d69bb210a55ca8e77197e447636b0f4deac"
+    },
+    {
+      "path": "sources/connected/hermes/agent/jiter_preload.py",
+      "sha256": "98e6b8131e74255f21000f55f4d77709e8c34200374819654dbea763cdbf6d1a"
+    },
+    {
+      "path": "sources/connected/hermes/agent/secret_scope.py",
+      "sha256": "6c43c265387340edc4095c0e9f3753302701e7444372f5bd8a68ddac14c66133"
+    },
+    {
+      "path": "sources/connected/hermes/agent/turn_context.py",
+      "sha256": "46ed030ee35a13f75994bf8e28cde3633db14969d1fb5c859fc0ff6964cbb0bd"
+    },
+    {
+      "path": "sources/connected/hermes/gateway/__init__.py",
+      "sha256": "8920ead12b3b78cc727b2c6257192e954bc790717676484ad66b3238e511b95e"
+    },
+    {
+      "path": "sources/connected/hermes/gateway/config.py",
+      "sha256": "72ecc152d060f0e08206f39857c5dbe7d73b258757d7cb1e74abeea9beb91db0"
+    },
+    {
+      "path": "sources/connected/hermes/gateway/dead_targets.py",
+      "sha256": "f6944dfbba75236ef79925c7c24c441c8c9307ebd7df31de06ba765f3d0c8e9b"
+    },
+    {
+      "path": "sources/connected/hermes/gateway/delivery.py",
+      "sha256": "25f6c3f942faad47c7552521453c86bc1562cfa36ebb4292bff9e645badbdbf6"
+    },
+    {
+      "path": "sources/connected/hermes/gateway/restart.py",
+      "sha256": "786ef1a6473bb9f1fbb8dcf4854aea802193782e430fe957f9e35076a25dee9a"
+    },
+    {
+      "path": "sources/connected/hermes/gateway/session.py",
+      "sha256": "d466283707e7a9a451771abd0572187390314dabcdfc4a199f25a5403e6c4c81"
+    },
+    {
+      "path": "sources/connected/hermes/gateway/session_lifecycle.py",
+      "sha256": "51e4ce1524efe87702cb4e28a243bb1f33555f6ebdc32dd2cc0960fef8525c88"
+    },
+    {
+      "path": "sources/connected/hermes/gateway/session_persistence.py",
+      "sha256": "ca6776c527b3d61f647b384d9028640b5480ada20b0b8da391772b73ac1fc7b2"
+    },
+    {
+      "path": "sources/connected/hermes/gateway/session_recovery.py",
+      "sha256": "a836dbf860ee9bd07ae83fdb95d4dcd1366a9ac1bccd7483f0e96380b3aa760b"
+    },
+    {
+      "path": "sources/connected/hermes/gateway/session_transcript.py",
+      "sha256": "41d738216547fa76901f7ad1d871e30f502fdd3b28594c524e2d6abd5d04ea5d"
+    },
+    {
+      "path": "sources/connected/hermes/gateway/shutdown_watchdog.py",
+      "sha256": "507b42c41eb280fd854b3764ea03d4d8653fce2881432f4b0985461a2b69c024"
+    },
+    {
+      "path": "sources/connected/hermes/gateway/status.py",
+      "sha256": "aaedf320b02db76f1f48f28f5dcf42166dc29843ac6e24535a7f25c03188f0ab"
+    },
+    {
+      "path": "sources/connected/hermes/gateway/whatsapp_identity.py",
+      "sha256": "bcd593d3f0bc9374984ef71061ca255998dd9cbe0b7adb02e5c8b525910a54d8"
+    },
+    {
+      "path": "sources/connected/hermes/hermes_cli/__init__.py",
+      "sha256": "0d78a58a9f27f32adfdac959e89767cecde93a424bcfbd39d64fb95f6cf13e6c"
+    },
+    {
+      "path": "sources/connected/hermes/hermes_cli/cli_output.py",
+      "sha256": "bc3b749d61c01ae4454211d20ecafc8acde0ed883937fcf8c13e66def94bf2b9"
+    },
+    {
+      "path": "sources/connected/hermes/hermes_cli/colors.py",
+      "sha256": "12d4cd7deaa3832a73b7758609cc9607871a9aa222c5423ca6c0f3e3d4cc2ee6"
+    },
+    {
+      "path": "sources/connected/hermes/hermes_cli/config.py",
+      "sha256": "ecf1b2ef043c72033f4e21bdf3cdce6fb242e2d260cfdbf44bb8cc3acb785c1c"
+    },
+    {
+      "path": "sources/connected/hermes/hermes_cli/config_defaults.py",
+      "sha256": "69c33c7d0a46e0d699874d337fa99fa37b0cdceb98ca5be1a9bce5bc84829720"
+    },
+    {
+      "path": "sources/connected/hermes/hermes_cli/config_providers.py",
+      "sha256": "241c1b75e6ad0f56dc87b9fd567565d6437b2499227b21ca76558a772cf5929d"
+    },
+    {
+      "path": "sources/connected/hermes/hermes_cli/default_soul.py",
+      "sha256": "b65192a631f0011fcef245c94d9741e0c716defe605d3edfd0e59f26da211d2d"
+    },
+    {
+      "path": "sources/connected/hermes/hermes_cli/env_loader.py",
+      "sha256": "4bdeccecea814299627f0e1a4fb54f9e93ba48a01f35b966337f7ad9a826f798"
+    },
+    {
+      "path": "sources/connected/hermes/hermes_cli/managed_scope.py",
+      "sha256": "1ef50ab8787f4a1c9fb3cbe562de426eb9b58a4bb16fe3960427921cd22773b6"
+    },
+    {
+      "path": "sources/connected/hermes/hermes_cli/personality.py",
+      "sha256": "b220d176cab97f79adbcd4da151c522792d9fde10489ba38a087d919ee13b260"
+    },
+    {
+      "path": "sources/connected/hermes/hermes_cli/route_identity.py",
+      "sha256": "451b936f17182121a251a0f44182d3daaa04e0f5bb4c0ec45c9b722de0b2a284"
+    },
+    {
+      "path": "sources/connected/hermes/hermes_cli/secret_prompt.py",
+      "sha256": "d523702f8899ee5b42eed38e45883c871bde991a070cd40304f8c82186966356"
+    },
+    {
+      "path": "sources/connected/hermes/hermes_constants.py",
+      "sha256": "e5f72a309b3689f5fa2e85065e8051f8e6f7686d1ec1741e7543cc5e56bea162"
+    },
+    {
+      "path": "sources/connected/hermes/hermes_state_ids.py",
+      "sha256": "c2b4531690fedd0f4d37c3f6c44f5478b4e87c1883b102c22a86340f3a4bdeb1"
+    },
+    {
+      "path": "sources/connected/hermes/pyproject.toml",
+      "sha256": "a674c321c63c3bfd9fa099fab5957a64092416f7771680b370a4d77e992744ba"
+    },
+    {
+      "path": "sources/connected/hermes/tools/__init__.py",
+      "sha256": "7bca460f476ac9ace706c8cfd07e98f8aae34d839862f0f68abafc3a8397cf35"
+    },
+    {
+      "path": "sources/connected/hermes/tools/ansi_strip.py",
+      "sha256": "71f339d1be720c24f407565b4a90cb55164dead2e860cf438258104fd96c1922"
+    },
+    {
+      "path": "sources/connected/hermes/tools/interrupt.py",
+      "sha256": "513945569eb46a6a253afc851a81e1157b66d7dbdff52a73c676c4fbce17247b"
+    },
+    {
+      "path": "sources/connected/hermes/tools/mcp_dashboard_oauth.py",
+      "sha256": "05548fd6d904b7f43e8dd208d44733a53abbaa43682aa163fafee6153a61b061"
+    },
+    {
+      "path": "sources/connected/hermes/tools/mcp_death_supervisor.py",
+      "sha256": "0ee964204f162dc1d0f1358dd33431f603b7f4ebcd53cda844fc704f02e36600"
+    },
+    {
+      "path": "sources/connected/hermes/tools/mcp_oauth.py",
+      "sha256": "2d339b93aa2163dee7ec8276fd137fa56a332104305582659d6d0c91d651ccfc"
+    },
+    {
+      "path": "sources/connected/hermes/tools/mcp_oauth_device.py",
+      "sha256": "9627f881dae8d93554f8243e1ad0b2f55e61470cb605f79718f6f5bfa0e6084d"
+    },
+    {
+      "path": "sources/connected/hermes/tools/mcp_oauth_manager.py",
+      "sha256": "2def464dd3fe0b1ce99e0aa118b28819f5ba38cf92e101903c9ffdf37b5c8ee8"
+    },
+    {
+      "path": "sources/connected/hermes/tools/mcp_oauth_provider.py",
+      "sha256": "36b9ea651cc205bba29014bf343b17359b83c6bbbf125ed3d325069962e84de3"
+    },
+    {
+      "path": "sources/connected/hermes/tools/mcp_schema_cache.py",
+      "sha256": "a3554591068d94347107d0ec887a8c8a528f283ff8dcec22871c349db31aea2c"
+    },
+    {
+      "path": "sources/connected/hermes/tools/mcp_tool.py",
+      "sha256": "0eb6e0a592722d2af4814fa4a9f00d2d260b4bd8bf71392c14116e8fcfcce7cb"
+    },
+    {
+      "path": "sources/connected/hermes/tools/mcp_tool_agent.py",
+      "sha256": "05a96e1dc3051339404d058c75d586bc0f6b67df09bf9cf48bae825b51f80963"
+    },
+    {
+      "path": "sources/connected/hermes/tools/mcp_tool_common.py",
+      "sha256": "ad1432cfc0d6ede806b64fab5f77945dbc2694786890b893169e56823c67d61e"
+    },
+    {
+      "path": "sources/connected/hermes/tools/mcp_tool_config.py",
+      "sha256": "f8002c2d65a1213250818912108df126f92c93f8a874a2cd4cb6cc63c0736d2d"
+    },
+    {
+      "path": "sources/connected/hermes/tools/mcp_tool_content.py",
+      "sha256": "980a73c4d045e029b39e690fd2cf24dfc7df59a233a5fe6f99862cb88a686810"
+    },
+    {
+      "path": "sources/connected/hermes/tools/mcp_tool_discovery.py",
+      "sha256": "b2aca5ad925f169ea9edbdc30894babe701cd51655823eb965aa5c5412552c58"
+    },
+    {
+      "path": "sources/connected/hermes/tools/mcp_tool_errors.py",
+      "sha256": "87e9d55837145f120c5e5d889bcb6ee2f9fd2f803f5c905e1993904d8e56e16f"
+    },
+    {
+      "path": "sources/connected/hermes/tools/mcp_tool_handlers.py",
+      "sha256": "ad152084f1b6a24c44c04c69315d11567e02bae0de5a26d7440dc5e2921ca743"
+    },
+    {
+      "path": "sources/connected/hermes/tools/mcp_tool_health.py",
+      "sha256": "ccef7fb0ea44753b5f728dd6ebc84e4daa7ad930fa71421d4bc81fee6100736e"
+    },
+    {
+      "path": "sources/connected/hermes/tools/mcp_tool_lifecycle.py",
+      "sha256": "cd464c59cb66abbda1126d3ae6c4977090ce762c40873754a6cd57f6922d4f55"
+    },
+    {
+      "path": "sources/connected/hermes/tools/mcp_tool_loop.py",
+      "sha256": "ac176bdb5084871fa3040510045f68f87ba5348328251c28389f60f3bac7d272"
+    },
+    {
+      "path": "sources/connected/hermes/tools/mcp_tool_registration.py",
+      "sha256": "4a35f71f174e1dd22ed1fa2f4ad48a73794c80be29cb4f0908974fed2a066448"
+    },
+    {
+      "path": "sources/connected/hermes/tools/mcp_tool_sampling.py",
+      "sha256": "595de91fbaea40378d59787b27fad763a42caa067a93685072f0e834a742dd21"
+    },
+    {
+      "path": "sources/connected/hermes/tools/mcp_tool_schema.py",
+      "sha256": "7fabc9d461c540121d06a82facd69e272bdabf99357bc7a3889915ad8747b4a5"
+    },
+    {
+      "path": "sources/connected/hermes/tools/mcp_tool_scope.py",
+      "sha256": "8ad76c51cb945c0788f83a3e876c527475373a1ace446a212ccbdef219bec825"
+    },
+    {
+      "path": "sources/connected/hermes/tools/mcp_tool_server_run.py",
+      "sha256": "6634add56acde1d241a303aeb8813dee027b4e65d83dad9ef48c3dbdaf628cbb"
+    },
+    {
+      "path": "sources/connected/hermes/tools/mcp_tool_transport.py",
+      "sha256": "691901e3bee4c8f49975b77a802a146d28c3970963753fbc539bb1a30809b3a2"
+    },
+    {
+      "path": "sources/connected/hermes/tools/osv_check.py",
+      "sha256": "d5a60a878b94a595ead77127e4bb671f498c7227fc4bd53742753fc63e92c7e2"
+    },
+    {
+      "path": "sources/connected/hermes/tools/registry.py",
+      "sha256": "fc1337a40ef7aaa3a598378e53e7ade76e8982a4e0055526961c3e59d8b3f400"
+    },
+    {
+      "path": "sources/connected/hermes/tools/tool_output_truncate.py",
+      "sha256": "c008f5f4dab87a9607e1d79ee5536207cededd574eb37a47e79c9587d59c3db1"
+    },
+    {
+      "path": "sources/connected/hermes/utils.py",
+      "sha256": "2aaf522b09fd913e411213ebcd5e5e59c1f484b699087bb68199a6a2933998a0"
+    },
+    {
+      "path": "sources/connected/unifi/LICENSE",
+      "sha256": "e0367bdcf6bf23dde6d9982e69d74caafae6082ab70567c627a37a6fef9350e2"
+    },
+    {
+      "path": "sources/connected/unifi/README.md",
+      "sha256": "cdbfa4c69c60cbb97957608a020c760ebdda8fa0c166aed8fce8509e1e7b8f5e"
+    },
+    {
+      "path": "sources/connected/unifi/docs/site/src/content/docs/tools/get_wan_status/index.md",
+      "sha256": "4ef347c2bada36ad3b60ce7849d9c8ca3ab80a8067ec33bc7d21685a0c0fd86c"
+    },
+    {
+      "path": "sources/connected/unifi/docs/site/src/content/docs/tools/list_wlans/index.md",
+      "sha256": "99758cb7dfcc76dc73ff8bca6290ceaca7021196510c3fcd68898b0b4b69f28c"
+    },
+    {
+      "path": "sources/connected/unifi/evals/cases/tool_selection.yaml",
+      "sha256": "9cd529e0598f0434b2ca9374052afc8bb51c2ae5a7942e4014501179a1097a2d"
+    },
+    {
+      "path": "sources/connected/unifi/pyproject.toml",
+      "sha256": "362da8fbd450aec60967b17ab1721a26018e2a35902c3756f8c5fc2a4b584dd0"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/__init__.py",
+      "sha256": "e203fea5f1e2fd2a3a126489703e0fa728d8a8b8359c4e62a74c67c82872bbd0"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/annotations.py",
+      "sha256": "15550a01fcbc3cf4ac5bde0b3a9f98f8a8e0f261c8cb5bc42dae9799a7e111b1"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/audit.py",
+      "sha256": "d337ca833bcde4ad56082924d764729d1e960e965f51e7548ebb7bd0c0714281"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/backends.py",
+      "sha256": "51f9206bc0e29073e4fe7a2e6637f656b2977a86eafc42e7bd32cf4dbdde31fe"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/cli/__init__.py",
+      "sha256": "d4165476845d762345943ba085a9ac3c42a27db1fc40a2edd615da015096cd68"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/cli/replay.py",
+      "sha256": "90fcc5a10b34e957ec71189fc72f9cf7c46db3efdab4a9953c628760cb90c7de"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/clients/__init__.py",
+      "sha256": "4ff0744204b4cafc3d74d5cce9566b7f54f90b0fa3548de931a21922fac74074"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/clients/access.py",
+      "sha256": "1b1a5befc89e541133096f8f01d031ec61dcc2d24cf88d0570978e85273d7b94"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/clients/access_stubs.py",
+      "sha256": "23f8827a56f18e17ebdcdcd135ad527fc1f8fedd7c48babf0bace074d2b77ee6"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/clients/errors.py",
+      "sha256": "f97804fd6feac809bdfa022a734a091182b82655a451479a7f65b9e0be8794bf"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/clients/ids.py",
+      "sha256": "a86f6d4fbb612141fc2d407ed85273a8bdfe2f8796f89eed7511ef9f0c6e7726"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/clients/protect.py",
+      "sha256": "b30f73c142694d17c011bf71f4f3e5ee7a1eeced08daef4d0b7bb31e95768e14"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/clients/protect_stubs.py",
+      "sha256": "1ed149994cc91f56de1c776f20faee680b837335be4458125ed75a04aa50a62d"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/clients/retry.py",
+      "sha256": "f2b1a335768779f65537b6856ab499367a90dd842b71140fb4e1506f8cab868c"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/clients/stats_shape.py",
+      "sha256": "817f2403fc398b0268ea483472fe70872cb75c34608f859a7b16bcef363c4a79"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/clients/stubs.py",
+      "sha256": "fc670c97b1b85ab342ed6cb42a79fe0985edb8149b9c43e7bf1f7457a2bd525c"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/clients/unifi.py",
+      "sha256": "c8493d804ee3f915b133903fbf1e6227df184bd9efa39d6a35a5240b5064b6f5"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/clients/unifi_os.py",
+      "sha256": "be4b233221a96cf91d65034e3e5810e97c70ecb2c9e602c62c6443a6b6fba599"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/config.py",
+      "sha256": "461f5b5fcd4a2eb7b893cdf74ac9b8c49cecc2be811ad21614ef1ea9fb32763d"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/dispatcher.py",
+      "sha256": "9462b9c73725698be47dc70602325d67364811dbf9c04927be6c14d9288f64fe"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/healthcheck.py",
+      "sha256": "43d7a508bee936de25a492cf204169e21d7b63ba0f0295d6939b894f44206e0e"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/logging_setup.py",
+      "sha256": "aa1159d2642cc12cdf6bae4f9b9f0393c8b061e37ce2d40da9083c516bb55b96"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/models.py",
+      "sha256": "722ba4561e64b8a4115739bc001448112ec1181988f72ec190f5bab14b9797e7"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/__init__.py",
+      "sha256": "10a7c7a199896dc2c87b73fc3f225b2ccb9df1a40b0627756630d66fea955af2"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/_audit.py",
+      "sha256": "1444f93adb79aff4c9c82d2608d36210cb3efaed4a2e45b3547e6f494762523a"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/_params.py",
+      "sha256": "5faa9c11310dde45334472060d5fe55dd4f3c740c28e53d3a3abf43dc8d1fb9f"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/access/__init__.py",
+      "sha256": "0471dca5b104f25adaaf91f1de4002d0a178a85a0a4a37c26dadc63d1fb2f251"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/__init__.py",
+      "sha256": "b26ccfb3d36fbcc0d693bfef37ee54f84e7f6f7cf755bdb06ca55407263b5f84"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/_common.py",
+      "sha256": "be46a6337347cf6670989bf2795d2db5266f5e675469a96328b76b0d47a89d78"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/_pending.py",
+      "sha256": "6b1856bf439065acee51ebce04f513cecd99f772ddc7f2b721ef2848561cb1ca"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/_verify.py",
+      "sha256": "ef0c900613a4c1d5a493cf37f04b11f0f02da3e1a62c58e2b8ff0b76fdead2f9"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/backup.py",
+      "sha256": "ac7a89a01cfffad59d45dbee8d38d1210b9e77c737b9cd140a0e59d585ea4488"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/clients.py",
+      "sha256": "71609234d800895a6b691c16662f2d41b828c7b77ea8c2459eba689417e71b9e"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/composites.py",
+      "sha256": "318f867341c7b4ab95544ae8ea91b1bc28e905c541ae76580aa31ce506395719"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/confirm.py",
+      "sha256": "5d69fb3a54c95d11ebfd0e4b45d44fb1ee79a6a0c294c70e99d2d13d74415299"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/console.py",
+      "sha256": "dd12d94bc4907f07d74fcc8577795ce9163ae409e940254803cace7304bad18f"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/content_filtering.py",
+      "sha256": "91c12900f9fd414f6a877e6cf8d362fb504b406be5715f4232b902025ab8dfea"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/devices.py",
+      "sha256": "c2c95b81a2875758bc67bb5a886a4cb8ea8783dbbaf1dbad471d41bb40d4cafb"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/dhcp.py",
+      "sha256": "4a6d49ce9830a20bf6a9f124030b4209950683d05f9a1a71df092153c4e57914"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/drift.py",
+      "sha256": "d1a99a0e81fcf66e3c7672594a7a9c625a275ff85214f995ac52e5812ebc5799"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/dynamic_dns.py",
+      "sha256": "3e237450464e02d9c208aef785dc8618d899ba88c4c63b842f652611f7e5e005"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/firewall.py",
+      "sha256": "f8e8857cde4acab5022d5ffb6f8b1bad1bc7b9572c28910108a15dab9a12c1f5"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/guest_portal.py",
+      "sha256": "9f82e3f5786ae9be68b23cc3341d11eac698cf984d0afcac57ead1af2c44b5b4"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/honeypot.py",
+      "sha256": "7f2fe2ee3725aa77d7ba4aaaea2cba511112a73db5f60d8c255276df2d06903b"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/ipv6.py",
+      "sha256": "8658bbe8917efd7e4170290958ea70a144c22ff6856f9423ecdae2687fc8dd32"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/observability.py",
+      "sha256": "68fe6575d74696a324f6264db544193c28a68ece60c5d6aada0e95430c0b73cb"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/port_forwards.py",
+      "sha256": "5f2852d8107ea7c944268f0f80e1071c4c613e4eb81f8ddc4758c5e7a8ca8f6e"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/port_profiles.py",
+      "sha256": "739fecb07e80edd191dc03ee13b45cd097bd57d8bed63914a5c9d71ff8fe594f"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/routing.py",
+      "sha256": "779bda595e61d86a6eca4a6a75e3bf39e81375b62d1e4c8f7a0245f7da0adccf"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/stats.py",
+      "sha256": "c6a6e81f07ab00626381a85187f26f38f45b130ad34b01ec4973c8e5ed71e3eb"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/teleport.py",
+      "sha256": "c537e070829d7ff25dec017d69150ff59e7029d2f5d725278d8336fbf83e6aa1"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/threat_management.py",
+      "sha256": "af8333303eaf43adaf1a59beec8e7de0c8539ce7d899d6ec6afc737a81ae9fb7"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/traffic.py",
+      "sha256": "e9a3838b9197b9c86d44dc1cc0bf9d013e09de08195afcd1662c95bebbfbebed"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/vlans.py",
+      "sha256": "dd5d0f9d25d218ec97d946d804e93a5b38e224dbefcc4eae4ada86609cb1e0b0"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/network/wlans.py",
+      "sha256": "ecc24f353a95cd0f6bdf4db4ce309295db0974a804d8e05e0c87c9d81892422f"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/modules/protect/__init__.py",
+      "sha256": "544fb9b2b252b1b92d539a85fa1abd84db2b408ea52297ce978b2f63fa7855f3"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/redaction.py",
+      "sha256": "d1b8907e819ba6ac1f690271ee90bd4b86065fde86264fb661380288e7c32ad3"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/responses.py",
+      "sha256": "468653f23e14ef7d455b49a24210b8609529f838e2bf168e5b97cf73a5d5f77f"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/scoping.py",
+      "sha256": "49bfb531a32beca1f919b5c50768c12f609ad94dc88ff38e16fce8e706a2b994"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/server.py",
+      "sha256": "83af9805764d728cadb6b2d0c9a1ddb8c66a686a7d72dc0c82586ad162ab4f0e"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/telemetry.py",
+      "sha256": "3ba5bde72e27599b78d56bbe1a1240c565804823360f3710d9aa4b551b12f168"
+    },
+    {
+      "path": "sources/connected/unifi/src/mcp_unifi/verification.py",
+      "sha256": "0888f9d1091c9aaa9efe1dbf26efbb7f3776cedf020a5c6375ba98c350d2c935"
+    },
+    {
+      "path": "sources/connected/unifi/tests/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "sources/connected/unifi/tests/conftest.py",
+      "sha256": "636d1a9e17aac08089e764aa52757f11ddab88cd714f8c123dc02f60e41a09bb"
+    },
+    {
+      "path": "sources/connected/unifi/tests/network/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "sources/connected/unifi/tests/network/conftest.py",
+      "sha256": "0569635786fcb158cbde248bcf450b9f9eb5b72cabc9a27f37192feb1dd2961f"
+    },
+    {
+      "path": "sources/connected/unifi/tests/network/test_wlans.py",
+      "sha256": "08dfe5a9c5aa60d16feac17ecc86ef1cb37056975c5b15243e6df4e98bfcb02e"
+    },
+    {
+      "path": "sources/connected/unifi/tests/test_adaptive_responses.py",
+      "sha256": "fd60a9f2237b24b2b867bb4b00b65c8efe48b5ee9d44f2b3ff074369d1041242"
+    },
+    {
+      "path": "sources/contrasts/adcp-after/client.ts",
+      "sha256": "ae23dbaf4c722010bbf7472dd4cf0dfe05974653260d4ff2ced83e01444e7302"
+    },
+    {
+      "path": "sources/contrasts/adcp-after/context.ts",
+      "sha256": "b67ea9ea40b71aea404bcc31e99f084b79d1af9e31895999cad7a9e62c37c174"
+    },
+    {
+      "path": "sources/contrasts/adcp-after/deterministic_testing.yaml",
+      "sha256": "5840724534d6dc2f8232c113a37da562005c0d8f4c6bb91a4b55d90da0a981f6"
+    },
+    {
+      "path": "sources/contrasts/adcp-after/mcp.ts",
+      "sha256": "f87f0605f79052af4e2dd20edf8bf66bfef552c641cc238921382d34d901625e"
+    },
+    {
+      "path": "sources/contrasts/adcp-after/path.ts",
+      "sha256": "2410029b21d56fd1f18bd0b2c029e3c7272a1a4af515bbd06888c5bd87e6bd07"
+    },
+    {
+      "path": "sources/contrasts/adcp-after/responses.ts",
+      "sha256": "907b6518b297c42782c2aded8a1e144d976d0a1e626c18367ead3844b9b1df3f"
+    },
+    {
+      "path": "sources/contrasts/adcp-after/runner.ts",
+      "sha256": "6677dc4b89011caa5b888370c41bd486ebd89af67425893f5e91dde4fe4bdbd9"
+    },
+    {
+      "path": "sources/contrasts/adcp-after/task-map.ts",
+      "sha256": "c2ae2a1dc784561934ca2876226ded9ae9aff7e3ed9f43756079f426e5c5e304"
+    },
+    {
+      "path": "sources/contrasts/adcp-after/test-controller.ts",
+      "sha256": "82f7f263c78645b00eb9e4cfa43a42d36b5914c4f60c28ceba85baeac591d1f0"
+    },
+    {
+      "path": "sources/contrasts/adcp-after/validations.ts",
+      "sha256": "2ab8264f87d0b51f4b2e772d62cc5f6083b08769f3566e82dcf80f18aa03c219"
+    },
+    {
+      "path": "sources/contrasts/adcp-before/mcp.ts",
+      "sha256": "f87f0605f79052af4e2dd20edf8bf66bfef552c641cc238921382d34d901625e"
+    },
+    {
+      "path": "sources/contrasts/adcp-before/runner.ts",
+      "sha256": "2ecc6ccf782ce4d84bbe79cf66e82b32cc789e4ad53d67d1aabc5cb3144c7620"
+    },
+    {
+      "path": "sources/contrasts/adcp-before/validations.ts",
+      "sha256": "5b66eacc505c5a12457638a519bb112f24d1b051d37a96fd38f83980f7200265"
+    },
+    {
+      "path": "sources/contrasts/langchain-after/langchain_mcp_adapters/tools.py",
+      "sha256": "935f4dac081578287d52e985e41e1f9c873c4ac6bc605717fc0816cc3b02f4b9"
+    },
+    {
+      "path": "sources/contrasts/langchain-after/pyproject.toml",
+      "sha256": "10706393dcad22594ca63415840710befca271fab53e18427d3f67ed3c87f6e6"
+    },
+    {
+      "path": "sources/contrasts/langchain-after/tests/test_tools.py",
+      "sha256": "3d9e723ff7866911115641907f56ab38e49469b5bdc43ea4b0b9a9022a8527e7"
+    },
+    {
+      "path": "sources/contrasts/langchain-after/tests/utils.py",
+      "sha256": "1f7ad5d88a72c6a79a2e9a2b5b643dc94a20a77a7861ab6afefa340fe2fab0dc"
+    },
+    {
+      "path": "sources/contrasts/langchain-before/langchain_mcp_adapters/tools.py",
+      "sha256": "ea172febbbfd5e2d7b5cb340a1c4446b6e8b2a7a6623e6d6f9a2ff7e116441aa"
+    },
+    {
+      "path": "sources/contrasts/langchain-before/pyproject.toml",
+      "sha256": "5474a21d183bd5150822ee54c2386b7d6d8bb008ae5ff1e6e863a4f0dca35424"
+    },
+    {
+      "path": "sources/contrasts/langchain-before/tests/test_tools.py",
+      "sha256": "c335701c4c7f0e099ca9c87c87430dcbfd077530e46e5257f391976d67ff7293"
+    },
+    {
+      "path": "sources/history/hermes-before/tools/mcp_tool.py",
+      "sha256": "c87dc8abacbb856ea783b771315284019401a434de9b7a7c470b627a379c2f18"
+    },
+    {
+      "path": "sources/history/hermes-combined/tools/mcp_tool.py",
+      "sha256": "d4dbff27c448897b12dbbe4ce23be17c1fa81e31d5dbcf6adb3d6c8908dc0791"
+    },
+    {
+      "path": "sources/history/hermes-september/tools/mcp_tool_handlers.py",
+      "sha256": "ad152084f1b6a24c44c04c69315d11567e02bae0de5a26d7440dc5e2921ca743"
+    },
+    {
+      "path": "sources/history/hermes-structured-first/tools/mcp_tool.py",
+      "sha256": "b5c2bd1cdf92f85e84ef921236d0e79a7de31a5ed0bb3554aa24eb04d3a6c9e1"
+    },
+    {
+      "path": "sources/history/superset-after/superset/mcp_service/middleware.py",
+      "sha256": "9e8e1d4fde2d4ba3d72e9a43043dd0dd425331f63eb84028fa371de8886b5cec"
+    },
+    {
+      "path": "sources/history/superset-before/superset/mcp_service/middleware.py",
+      "sha256": "5733b2200ed145996e1ffff1cbcf9a2ef1d7570fd5155b0d6b1065b5065d92dc"
+    },
+    {
+      "path": "sources/policies/after-prune/tests/tools/test_mcp_structured_content.py",
+      "sha256": "2e3ffef7c36c535160429e9a5c850019a44913ec6f201799dcbce2474d20f979"
+    },
+    {
+      "path": "sources/policies/before-prune/tests/tools/test_mcp_structured_content.py",
+      "sha256": "fd02095865f154bf09f794aac738d5fee1fe98d8630f312a5eb05987379e9ec0"
+    },
+    {
+      "path": "sources/policies/dedup/tests/tools/test_mcp_structured_content.py",
+      "sha256": "e90a8babf40e69f92ea0e0328b4e2dd6f6544a853d9b0431d878e940dd874a14"
+    },
+    {
+      "path": "sources/policies/september/tests/tools/test_mcp_structured_content.py",
+      "sha256": "60884e9110cb6353db1cf76b3288e2c278a73a8f94e80f68116292ea4d7f6bc3"
+    },
+    {
+      "path": "sources/policies/september/tools/ansi_strip.py",
+      "sha256": "71f339d1be720c24f407565b4a90cb55164dead2e860cf438258104fd96c1922"
+    },
+    {
+      "path": "sources/policies/september/tools/mcp_tool_common.py",
+      "sha256": "ad1432cfc0d6ede806b64fab5f77945dbc2694786890b893169e56823c67d61e"
+    },
+    {
+      "path": "sources/policies/september/tools/mcp_tool_content.py",
+      "sha256": "980a73c4d045e029b39e690fd2cf24dfc7df59a233a5fe6f99862cb88a686810"
+    },
+    {
+      "path": "sources/policies/september/tools/registry.py",
+      "sha256": "fc1337a40ef7aaa3a598378e53e7ade76e8982a4e0055526961c3e59d8b3f400"
+    },
+    {
+      "path": "sources/policies/september/tools/tool_output_truncate.py",
+      "sha256": "c008f5f4dab87a9607e1d79ee5536207cededd574eb37a47e79c9587d59c3db1"
+    },
+    {
+      "path": "sources/policies/unifi/LICENSE",
+      "sha256": "e0367bdcf6bf23dde6d9982e69d74caafae6082ab70567c627a37a6fef9350e2"
+    },
+    {
+      "path": "sources/policies/unifi/pyproject.toml",
+      "sha256": "362da8fbd450aec60967b17ab1721a26018e2a35902c3756f8c5fc2a4b584dd0"
+    },
+    {
+      "path": "sources/policies/unifi/src/mcp_unifi/responses.py",
+      "sha256": "468653f23e14ef7d455b49a24210b8609529f838e2bf168e5b97cf73a5d5f77f"
+    },
+    {
+      "path": "sources/policies/unifi/tests/test_adaptive_responses.py",
+      "sha256": "fd60a9f2237b24b2b867bb4b00b65c8efe48b5ee9d44f2b3ff074369d1041242"
+    },
+    {
+      "path": "sources/webui/json_codec.py",
+      "sha256": "b80b96cb2d5f00fe738ad9ba86ff4bcdbddb8f603741c5308461e0213af2d0f9"
+    },
+    {
+      "path": "sources/webui/webui-media-after/middleware.py",
+      "sha256": "7a534b9003bec4db476d50bc71cd7ee54443b04d6e208ab5e6f86b48fc8e3a42"
+    },
+    {
+      "path": "sources/webui/webui-media-after/misc.py",
+      "sha256": "d41212c582e04a41849f0db988385cf0c90d0daa06efee41b8cd9befc3f6d707"
+    },
+    {
+      "path": "sources/webui/webui-media-before/middleware.py",
+      "sha256": "019632dbc6accafa2927da55a203b752752c5a5bb5f43a7a05fa6afd2ac2ba06"
+    },
+    {
+      "path": "sources/webui/webui-media-before/misc.py",
+      "sha256": "d41212c582e04a41849f0db988385cf0c90d0daa06efee41b8cd9befc3f6d707"
+    },
+    {
+      "path": "fixtures/adcp-steps.json",
+      "sha256": "120268054853995ddb9fd246391d2a6e93da4693565a902f86bf7b0221e3e652"
+    },
+    {
+      "path": "fixtures/count-oracle.json",
+      "sha256": "0d0db27d9fb92016856f2b88c48e22811b7922d5262319ef17d6426707f83a47"
+    },
+    {
+      "path": "fixtures/guidance.json",
+      "sha256": "58148edc5f21ec4b44de9786e6eae1e3473993272e8d4f375b0886d12421f383"
+    },
+    {
+      "path": "fixtures/seed.json",
+      "sha256": "1667481fa7873bbc352427aff09fa8c316e942fa4e0e1d4cff21e167f5d4871f"
+    },
+    {
+      "path": "fixtures/tasks.json",
+      "sha256": "94142067b0dbf2804fa7d13afa144ef710fba1ba4e97ca8d7864816829368743"
+    },
+    {
+      "path": "requirements/consumer.txt",
+      "sha256": "3f682c9dd77681116aeab0ff86d9dece13b9fa0cc19305523dcda6f48868a2a8"
+    },
+    {
+      "path": "requirements/git.txt",
+      "sha256": "631d3c9ed31fdfce41d2ce7ca9a69674bd3affda62b3d19daed34c056ebb9aff"
+    },
+    {
+      "path": "requirements/handlers.txt",
+      "sha256": "c88469e05b236edc7dea71360b6d09a998326b7c4b821befb2373cec850f9cde"
+    },
+    {
+      "path": "requirements/langchain.txt",
+      "sha256": "434f9b1c062235eda402f7315a806ced471cfd7688c283e32288f97bf93aa6b9"
+    },
+    {
+      "path": "requirements/producer.txt",
+      "sha256": "18616d1be1048cb9cbb0a94e5fdf0f3a281eb594da04e31387308041cf3b4d85"
+    },
+    {
+      "path": "requirements/typescript/package-lock.json",
+      "sha256": "1e0ca3d4694a5f24abb6af60c27b8657562041b6de443a6fc35ea20fe2f8876c"
+    },
+    {
+      "path": "requirements/typescript/package.json",
+      "sha256": "66cf4db4ce37e2e2de0922c75bbea0710a1e5332502e6dbe67fd14e13c859298"
+    },
+    {
+      "path": "requirements/webui.txt",
+      "sha256": "7097f73d679467ab19a9401f5ad9315f27693b7b3bd4f1e698aea9178417245e"
+    },
+    {
+      "path": "provenance/NOTICE.txt",
+      "sha256": "acf66c59ed653050285f0b60df3d35ecd672e56c8019e8975f9fb34c9e46cbb5"
+    },
+    {
+      "path": "provenance/agno/source-manifest.json",
+      "sha256": "8dc74cf74c332230118c16e027b39fa9cdb1396f37e37925639abbac9b3209fb"
+    },
+    {
+      "path": "provenance/clients/license-provenance.json",
+      "sha256": "cffb11b8f847703308ef2a3c2283f29fd8fef13bc57cccd0da463a9ba85a6fee"
+    },
+    {
+      "path": "provenance/clients/test-source-provenance.json",
+      "sha256": "9280fbd5108009138b9f1e53b70b9eda7868165cd0beee96a383709b631e8e3a"
+    },
+    {
+      "path": "provenance/connected/git-package-source-manifest.json",
+      "sha256": "fbff7c9903035b68c966a41ada74d27c22990bcb7769bad146470930f403b372"
+    },
+    {
+      "path": "provenance/connected/hermes-upstream-tree.json",
+      "sha256": "c151a3f7dabf72d85c9bad527bab2cc413a370d33285826bb06dcc00d2655e75"
+    },
+    {
+      "path": "provenance/connected/source-manifest.json",
+      "sha256": "8e413abf54f6b660285e5818950f3f312a4513dc2c81ea625f2f39694b277eb6"
+    },
+    {
+      "path": "provenance/connected/unifi-upstream-tree.json",
+      "sha256": "d08fe9dbcaf214f54eae8c150eab876e27baef896acf3a0bb11f3a2fab0656e7"
+    },
+    {
+      "path": "provenance/contrasts/source-manifest.json",
+      "sha256": "808e50367bc3840b4436cf06396edc8da139f2c7689824a12633031e5f3d08eb"
+    },
+    {
+      "path": "provenance/history/source-manifest.json",
+      "sha256": "a558203208b5c3419885858b7b6e623898307f2ec0c93c20d86c677bb7edcde9"
+    },
+    {
+      "path": "provenance/licenses/adcp.txt",
+      "sha256": "7afa3b8b1e0cc5a7e4efe5db5a61db7798e19074a8ff6e519bb0849b3911257a"
+    },
+    {
+      "path": "provenance/licenses/agno.txt",
+      "sha256": "ced3370bfb5fecbf9f0f0d60644b2579869bc786a8fafb75bdf8a58d31cad69c"
+    },
+    {
+      "path": "provenance/licenses/hermes.txt",
+      "sha256": "dcd3033e4a5a5a6cfaa9df33892f0d5b42247988edd7fda918ac704c8cf392b9"
+    },
+    {
+      "path": "provenance/licenses/langchain.txt",
+      "sha256": "443c221bd2558bec654d76856a0ea97fb660937375b656d062a26e5ae7868fbf"
+    },
+    {
+      "path": "provenance/licenses/openwebui.txt",
+      "sha256": "53743046c7807b141d0a20c5af57a7ef42cfb6f52199a3db9182ee3337f6e7d3"
+    },
+    {
+      "path": "provenance/licenses/superset.txt",
+      "sha256": "661e0063e19b81e9dfc6e8f02dba65f2c2a2508eb834be41c4f95cae3ea5cd41"
+    },
+    {
+      "path": "provenance/policies/source-manifest.json",
+      "sha256": "49529eaac1af5582949f69bddc0afa562813b6d2d68ee6ed2cb8abd171835592"
+    },
+    {
+      "path": "provenance/webui/source-content-verification.json",
+      "sha256": "5ac6a2cc473e9e4294dc0d6eb2489aacb55abc056a14e45b798b98ddb93417b7"
+    }
+  ]
+}

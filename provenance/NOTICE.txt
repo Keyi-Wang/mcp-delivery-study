@@ -1,0 +1,22 @@
+Source attribution
+==================
+Study scripts: Keyi Wang, East China Normal University, 2026.
+No additional blanket license is assigned by this publication.
+
+Upstream source snapshots retain their original bytes and copyright notices.
+Version and source-location records are in the adjacent per-case directories.
+Fixed-input checksums are listed in inputs.json.
+
+Third-party licenses:
+  licenses/agno.txt
+  licenses/hermes.txt
+  licenses/openwebui.txt
+  licenses/superset.txt
+  licenses/langchain.txt
+  licenses/adcp.txt
+  ../sources/connected/hermes/LICENSE
+  ../sources/connected/unifi/LICENSE
+  ../sources/connected/git-package/LICENSE
+
+Experimental patch variants are generated under outputs/ during execution.
+They are controlled interventions, not upstream releases.

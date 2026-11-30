@@ -1,0 +1,9 @@
+outputs/
+.venv*/
+.mcp-ts-runtime/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+.env
+.env.*
